@@ -4,7 +4,6 @@ JobTrack is a small full-stack web app for tracking job and internship applicati
 
 **Problem it solves:** applications end up scattered across spreadsheets, emails and bookmarks, and follow-ups get forgotten. JobTrack keeps them in one place and shows the pipeline at a glance: Wishlist → Applied → Interview → Offer / Rejected.
 
-**Demo:** _add link to live app or screen recording here_
 
 ---
 
@@ -117,7 +116,7 @@ Errors use the shape `{ "message": "...", "errors": { "field": "reason" } }` wit
 **Prerequisites:** Node.js 18+ and MongoDB, either installed locally or a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster.
 
 ```bash
-git clone https://github.com/<your-username>/jobtrack.git
+git clone https://github.com/diya-16/jobtrack.git
 cd jobtrack
 ```
 
@@ -215,4 +214,4 @@ Code0 was most useful for the review and for the structured plan-then-approve wo
 ---
 
 ## Author
-_Your name_ · _GitHub profile link_
+Diya Malik · https://github.com/diya-16
