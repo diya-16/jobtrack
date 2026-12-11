@@ -2,7 +2,7 @@ import Application, { STATUSES } from '../models/Application.js';
 import { ApiError, asyncHandler } from '../utils/ApiError.js';
 
 // Whitelist body fields so clients cannot set _id, createdAt, etc.
-const FIELDS = ['company', 'role', 'status', 'location', 'jobUrl', 'appliedDate', 'notes'];
+const FIELDS = ['company', 'role', 'status', 'location', 'jobUrl', 'appliedDate', 'notes', 'followUpDate'];
 const pick = (body = {}) =>
   Object.fromEntries(FIELDS.filter((key) => body[key] !== undefined).map((key) => [key, body[key]]));
 

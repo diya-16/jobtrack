@@ -17,6 +17,7 @@ export default function ApplicationList({ applications, loading, onStatusChange,
             <p className="muted">
               {formatDate(a.appliedDate)}
               {a.location && ` · ${a.location}`}
+              {a.followUpDate && ` · Follow up: ${formatDate(a.followUpDate)}`}
               {a.jobUrl && (
                 <>
                   {' · '}

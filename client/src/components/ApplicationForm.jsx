@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { STATUSES } from '../constants.js';
 
 const today = () => new Date().toISOString().slice(0, 10);
-const blank = () => ({ company: '', role: '', status: 'Applied', location: '', jobUrl: '', appliedDate: today(), notes: '' });
+const blank = () => ({ company: '', role: '', status: 'Applied', location: '', jobUrl: '', appliedDate: today(), notes: '', followUpDate: '' });
 
 const fromApplication = (a) => ({
   company: a.company,
@@ -12,6 +12,7 @@ const fromApplication = (a) => ({
   jobUrl: a.jobUrl || '',
   appliedDate: a.appliedDate ? a.appliedDate.slice(0, 10) : today(),
   notes: a.notes || '',
+  followUpDate: a.followUpDate ? a.followUpDate.slice(0, 10) : '',
 });
 
 export default function ApplicationForm({ editing, onSubmit, onCancel }) {
@@ -70,6 +71,7 @@ export default function ApplicationForm({ editing, onSubmit, onCancel }) {
           </select>
         )}
         {field('appliedDate', 'Applied on', <input type="date" value={values.appliedDate} onChange={set('appliedDate')} />)}
+        {field('followUpDate', 'Follow-up date', <input type="date" value={values.followUpDate} onChange={set('followUpDate')} />)}
         {field('location', 'Location', <input value={values.location} onChange={set('location')} maxLength={100} />)}
         {field('jobUrl', 'Job URL', <input placeholder="https://…" value={values.jobUrl} onChange={set('jobUrl')} />)}
       </div>

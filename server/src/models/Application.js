@@ -32,6 +32,7 @@ const applicationSchema = new mongoose.Schema(
     },
     appliedDate: { type: Date, default: Date.now },
     notes: { type: String, trim: true, maxlength: [1000, 'Notes must be at most 1000 characters'] },
+    followUpDate: { type: Date },
   },
   { timestamps: true }
 );
